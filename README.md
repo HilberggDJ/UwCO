@@ -6,3 +6,6 @@ Lab 2 - https://github.com/valdemarcz/UWB/blob/main/LAB2.md
 
 Lab 3 - [LAB3.md](LAB3.md) — IAM i prywatne dane w S3
     raport -> [dowody/03-iam-s3.md](dowody/03-iam-s3.md)
+
+Lab 4 - [LAB4.md](LAB4.md) — HTTP API i stan w DynamoDB
+    raport -> [dowody/04-api-dynamodb.md](dowody/04-api-dynamodb.md)
